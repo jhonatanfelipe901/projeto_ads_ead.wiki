@@ -1,10 +1,10 @@
 Link Aplicação: https://react-ads-loko.herokuapp.com/
 
+Vídeo de apresentação: https://youtu.be/ZNHboQlhlr0
+
 **Username**: jhonatan91
 
 **Password**: jhonatan91
-
-Vídeo de apresentação: https://youtu.be/ZNHboQlhlr0
 
 Pontos importantes: 
 
@@ -31,13 +31,21 @@ Quadro Kanban: https://chutesalcampeonatos.kanbantool.com/b/900001#?
 
 
 Front-End - Desenvolvimento I - Jhonatan Felipe
+
 Back-End - Desenvolvimento I - Gustavo da Rocha
+
 Front-End - Desenvolvimento II - Jhonatan Felipe
+
 Back-End - Desenvolvimento II - Vitor Senne
+
 Modelagem Banco de Dados - Ruan
+
 Implantação Banco de Dados (Azure) - Gustavo Oda
+
 Implantação Back-End (Azure) - Gustavo Oda
+
 Implantação Front-End (Heroku) - Gustavo da Rocha
+
 Gerenciamento do Escopo e Diagramas - Vitor Senne
 
 
